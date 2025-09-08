@@ -1,0 +1,70 @@
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  overflow-y: auto;
+  background-color:  #ffffff;
+}
+
+.image-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-inline: auto;
+  padding: 10px;
+  border: 1px solid #f1f1f1;
+  max-width: 1200px;
+}
+
+.image-box {
+  max-width: 1136px;
+  background-color: #f3f4f6;
+  box-shadow: 0 0 6px -4px rgba(0, 0, 0, 0.12), 0 6px 16px 0 rgba(0, 0, 0, 0.04), 0 6px 28px 8px rgba(0, 0, 0, 0.05);
+}
+
+.preview-img {
+  width: 100%;
+  border-radius: 2px;
+}
+
+.mask {
+  opacity: 0.45;
+}
+
+
+.photoSliderStyle .PhotoView-Slider__BannerWrap {
+  background-color: transparent;
+}
+.photoSliderStyle .PhotoView-Slider__Counter {
+  background-color: rgba(0,0,0,.5);
+
+}
+.photoSliderStyle .PhotoView-Slider__ArrowLeft {
+  left: 27px !important;
+  svg {
+    border-radius: 50%;
+  }
+}
+.photoSliderStyle .PhotoView-Slider__ArrowRight {
+  right: 27px !important;
+}
+
+.photoSliderStyle .PhotoView-Slider__ArrowRight svg {
+  border-radius: 50%;
+}
+
+.photoSliderStyle .PhotoView-Slider__toolbarIcon {
+  position: absolute;
+  top: 85px;
+  right: 40px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+}
+
+.lightbox-container {
+  background-color: rgba(0, 0, 0, 0.45);
+}
